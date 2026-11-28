@@ -1,0 +1,125 @@
+************************************************************************************************************************************
+***                                                                                                                              ***
+*** Elements Version 9.20j (x64) - 28/11/2026 21:23                                                                              ***
+*** Platform: Windows 10                                                                                                         ***
+*** Architecture: x64                                                                                                            ***
+*** Serial Number:                                                                                                               ***
+*** User:                                                                                                                        ***
+***                                                                                                                              ***
+*** TITLE:   * C:\Users\juanh\Documents\Altium\Projects\FPGA_Modular_DevBoard\doc\Simulations\Input_buttons_negative_pulse.wxsch***
+*** NETLIST: C:\Users\juanh\Documents\Altium\Projects\FPGA_Modular_DevBoard\doc\Simulations\design.net                           ***
+***                                                                                                                              ***
+************************************************************************************************************************************
+
+********************************************************************************
+***                                                                          ***
+***                                Input Deck                                ***
+***                                                                          ***
+********************************************************************************
+
+.options bjtPSpiceSubNode=1
+.options allowdivzero=1
+.options initCondMode=2
+.options icres=0.002
+.options inhibitAttoISource=1
+#SIMETRIX
+V2 V2_P 0 3.3
+V1 V1_P 0 3.3 Pulse(0 3.3 0 10n 10n 124.99999m 250m)
+C1 R2_N 0 100n IC=0  BRANCH={IF(ANALYSIS=2||ANALYSIS=3||ANALYSIS>5||ANALYSIS=5,1,0)} ICMODE=0
+X$S1 R1_N 0 V1_P 0 perfect_switch params: VON=300m VOFF=3 RMID=1 pinnames: P N CP CN
+.GRAPH R2_N axisType="auto" persistence=-1 curveLabel="Vi" analysis="tran|ac|dc" xLog="auto" yLog="auto"  nowarn=true GUID="b1b835c8-f5c6-4ef7-a8ad-77430954f1cd" disabled=false PROBEREF=Probe1  
+R3 R2_N 0 3.3Meg
+R2 R1_N R2_N 120k
+R1 V2_P R1_N 68k
+.tran 0 300m 0 100n
+.subckt perfect_switch P N VCP VCN params: VON=1 VOFF=0 RMID=1
+*#LABELS ,ON Voltage,OFF Voltage,Midway Resistance::1p
+.model perfect_switch perfect_switch VON={VON} VOFF={VOFF} RMID={RMID}
+U1 P N VCP VCN perfect_switch
+.ends
+
+********************************************************************************
+***                                                                          ***
+*** Starting Transient analysis at 21:23                                     ***
+***                                                                          ***
+*** Analysis card: .tran 0 300m 0 100n                                       ***
+***                                                                          ***
+********************************************************************************
+********************************************************************************
+***                                                                          ***
+***                            Simulation Options                            ***
+***                                                                          ***
+********************************************************************************
+RELTOL                    0.001
+ABSTOL                    1e-12
+VNTOL                     1e-06
+POINTTOL                  0.001
+TEMPERATURE               27C
+GMIN                      1e-12
+Matrix Solver             UF KLU Version 1.1
+
+
+
+********************************************************************************
+***                                                                          ***
+***                             Device parameters                            ***
+***                                                                          ***
+********************************************************************************
+Instance parameters for devices of type CAP3
+============================================
+Instance:    C1           
+Using model: $CAP3        
+
+branch       1            
+
+
+Model parameters for devices of type perfect_switch
+===================================================
+Model:       S1.          
+             perfect_swit 
+             ch           
+
+RMID         1            
+VOFF         3            
+VON          300m         
+
+
+Analysis statistics
+===================
+
+Nominal temperature = 27
+Operating temperature = 27
+Total iterations = 6.00022e+06
+Transient iterations = 6.00022e+06
+Transient timepoints = 3.00011e+06
+Accepted timepoints = 3.00008e+06
+Total analysis time = 11.406
+Transient time = 0
+Matrix reordering time = 0
+L-U decomposition time = 0
+Matrix solve time = 0
+Load time = 0
+Transient L-U decomp time = 0
+Transient solve time = 0
+Circuit build time = 0.016
+Simulator initialise time = 0
+Data write time = 0
+Convergence test time = 0
+LTE time = 0
+JI2 Iterations = 4
+Diag. GMIN stepping iterations = 0
+Junc. GMIN stepping iterations = 0
+Source stepping iterations = 0
+PTA iterations = 0
+Number of matrix fill ins = -3
+Number of initial matrix elements = 18
+Circuit equations = 9
+State vector size = 13
+Number of write buffer faults = 0
+
+Run statistics
+==============
+
+Netlist read in time = 0.016
+Total run time = 11.468 seconds
+Analysis concluded 28/11/2026 21:23
