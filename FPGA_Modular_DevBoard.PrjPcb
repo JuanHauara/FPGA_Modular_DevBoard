@@ -260,7 +260,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=19
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -356,6 +356,23 @@ GenerateClassCluster=0
 DocumentUniqueId=QHRMWJEI
 
 [Document19]
+DocumentPath=seven_segment_displays.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=11
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=AGOJJZQO
+
+[Document20]
 DocumentPath=buttons_switches_1.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -372,14 +389,14 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RVQBZCNB
 
-[Document20]
+[Document21]
 DocumentPath=buttons_switches_2.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=20
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -388,23 +405,6 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=OZFLEDZT
-
-[Document21]
-DocumentPath=seven_segment_displays.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=11
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=AGOJJZQO
 
 [Document22]
 DocumentPath=..\..\Library\Altium_components_library_jh\componentes_sueltos\SN74LVC4245APW\SN74LVC4245APW.PcbLib
