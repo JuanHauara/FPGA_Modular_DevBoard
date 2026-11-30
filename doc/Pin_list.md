@@ -1,8 +1,7 @@
 Pines de la FPGA
 =================
 
-    Pines J3:
-    ---------
+    *Pines J3:
         IO_F8
         IO_C12
         IO_E10
@@ -32,8 +31,7 @@ Pines de la FPGA
         IO_A4
         IO_A3
 
-    Pines J4:
-    ---------
+    *Pines J4:
         STM32H750_LCD_SPARE3
         STM32H750_PD0
         STM32H750_PD2
@@ -66,8 +64,7 @@ Pines de la FPGA
         STM32H750_LCD_R5
         IO_B16
 
-    Pines J6:
-    ---------
+    *Pines J6:
         IO_T12
         USB_TTL_TX
         NOR_FLASH_2_C\E\
@@ -101,8 +98,7 @@ Pines de la FPGA
         STM32H750_LCD_B3
         STM32H750_PD8
 
-    Pines J8:
-    ---------
+    *Pines J8:
         STM32F411_NOR_FLASH_C\E\
         STM32F411_SPI_MISO
         PCLKT3_0
@@ -137,7 +133,7 @@ Pines de la FPGA
         IO_F3
 
 Los siguientes pines de la FPGA pueden conectarse a la SRAM o al MCU STM32H750
--------------------------------------------------------------------------------
+===============================================================================
 
     *Conectar FPGA a la SRAM (Puentes entre P18 y P19):
         IO_F8 --> SRAM_C\E\
@@ -204,7 +200,7 @@ Los siguientes pines de la FPGA pueden conectarse a la SRAM o al MCU STM32H750
         IO_B16 --> STM32H750_PB3
 
 Los siguientes pines de la FPGA pueden conectarse a la parallel NOR FLASH o al MCU STM32H750
----------------------------------------------------------------------------------------------
+=============================================================================================
 
     *Conectar FPGA a la MicroSD (Puentes entre P38 y P40):
         IO_M6 --> PAR_NOR_A14
@@ -272,8 +268,9 @@ Los siguientes pines de la FPGA pueden conectarse a la parallel NOR FLASH o al M
 
 Los chips memorias serial NOR flash tiene estos pines dedicados en la PFGA.
 Se pueden conectar uno a la vez al MCU STM32F411 para poder programarlos 
-mediante puentes en P26 - P27 o P29 - P30:
-----------------------------------------------------------------------------
+mediante puentes en P26 - P27 o P29 - P30.
+============================================================================
+
     NOR_FLASH_2_C\E\
     NOR_FLASH_2_DO
     NOR_FLASH_2_W\P\
@@ -294,32 +291,144 @@ Se conectan a estos pines del STM32F411:
     -STM32F411_SPI_SCK
 
 
-El convertidor USB a TTL tiene estos pines dedicados en la PFGA, no se puede conectar a los MCU:
-------------------------------------------------------------------------------------------------
+El convertidor USB a TTL tiene estos pines dedicados en la PFGA, no se puede conectar a los MCU
+================================================================================================
+
     USB_TTL_DTR
     USB_TTL_RX
     USB_TTL_TX
 
-El buzzer puede ser accionado por cualquiera de estos pines seleccionandolos mediante P23:
-------------------------------------------------------------------------------------------
+El buzzer puede ser accionado por cualquiera de estos pines seleccionandolos mediante P23
+==========================================================================================
+
     STM32F411_buzzer
     STM32H750_buzzer
     FPGA_buzzer
 
 Los siguientes pines de la FPGA pueden conectarse a la MicroSD o al MCU STM32H750
-----------------------------------------------------------------------------------
+==================================================================================
 
     *Conectar FPGA a la MicroSD (Puentes entre P34 y P35):
-        IO_E15  --> MicroSD_CS
-        IO_G2   --> MicroSD_MOSI
-        IO_F15  --> MicroSD_CLK
-        IO_R8   --> MicroSD_MISO
-        IO_G15  --> MicroSD_card_detect
+        IO_G15 --> MicroSD_CS
+        IO_F15 --> MicroSD_MOSI
+        IO_E15 --> MicroSD_CLK
+        IO_C15 --> MicroSD_MISO
+        IO_F14 --> MicroSD_card_detect
 
     *Conectar FPGA al MCU STM32H750 (Puentes entre P33 y P34):
-        IO_E15  --> STM32H750_LCD_G2
-        IO_G2   --> STM32H750_LCD_B3
-        IO_F15  --> STM32H750_LCD_R3
-        IO_R8   --> STM32H750_LCD_HSYNC
-        IO_G15  --> STM32H750_LCD_B4
+        IO_G15 --> STM32H750_LCD_G2
+        IO_F15 --> STM32H750_LCD_VSYNC
+        IO_E15 --> STM32H750_LCD_R3
+        IO_C15 --> STM32H750_LCD_HSYNC
+        IO_F14 --> STM32H750_LCD_R5
+
+Pines de la placa DevEBox con MCU STM32H750
+============================================
+
+    *Pines J2:
+        STM32H750_PD9
+        STM32H750_PD8
+        STM32H750_PD11
+        STM32H750_LCD_B3
+        STM32H750_PD13
+        STM32H750_PD12
+        STM32H750_PD15
+        STM32H750_PD14
+        STM32H750_LCD_G6
+        STM32H750_LCD_HSYNC
+        STM32H750_LCD_SPARE1
+        STM32H750_LCD_SPARE2
+        STM32H750_PA9
+        LCD_BACKLIGHT_PWM
+        STM32H750_PA10
+        STM32H750_PA15
+        STM32H750_LCD_SPARE3
+        STM32H750_LCD_SPARE4
+        STM32H750_PD0
+        STM32H750_LCD_SPARE5
+        STM32H750_PD2
+        STM32H750_PD1
+        STM32H750_PD4
+        STM32H750_LCD_G7
+        STM32H750_LCD_B2
+        STM32H750_PD5
+        STM32H750_PB3
+        STM32H750_PD7
+        STM32H750_PB5
+        STM32H750_PB4
+        STM32H750_PB7
+        STM32H750_PB6
+        STM32H750_LCD_B7
+        STM32H750_LCD_B6
+        STM32H750_PE1
+        STM32H750_PE0
+
+    *Pines J3:
+        STM32H750_PB15
+        STM32H750_PB14
+        STM32H750_PB13
+        STM32H750_PB12
+        STM32H750_LCD_G5
+        STM32H750_LCD_G4
+        STM32H750_LCD_R7
+        STM32H750_LCD_CLK
+        STM32H750_LCD_DE
+        STM32H750_LCD_B4
+        STM32H750_LCD_G3
+        STM32H750_PE10
+        STM32H750_PE9
+        STM32H750_PE8
+        STM32H750_PE7
+        STM32H750_PB2
+        STM32H750_LCD_R6
+        STM32H750_LCD_R3
+        STM32H750_PC5
+        STM32H750_PC4
+        STM32H750_PA7
+        STM32H750_LCD_G2
+        STM32H750_LCD_R4
+        STM32H750_LCD_VSYNC
+        STM32H750_LCD_B5
+        STM32H750_PA2
+        STM32H750_LCD_R2
+        STM32H750_PA0
+        STM32H750_PC3
+        STM32H750_PC2
+        STM32H750_PC1
+        STM32H750_LCD_R5
+        STM32H750_PC13
+        STM32H750_PE6
+        STM32H750_PE5
+        STM32H750_PE4
+        STM32H750_PE3
+        STM32H750_buzzer
+
+Pines de la placa BlackPill con MCU STM32F411
+==============================================
+
+    STM32F411_PA9
+    STM32F411_PB10
+    STM32F411_PA10
+    STM32F411_buzzer
+    STM32F411_PA15
+    STM32F411_PB1
+    STM32F411_PB3
+    STM32F411_PB0
+    STM32F411_PB4
+    STM32F411_PA7
+    STM32F411_PB5
+    STM32F411_PA6
+    STM32F411_PB6
+    STM32F411_PA5
+    STM32F411_PB7
+    STM32F411_PA4
+    STM32F411_PB8
+    STM32F411_PA3
+    STM32F411_PB9
+    STM32F411_PA2
+    STM32F411_PA1
+    STM32F411_PA0
+    STM32F411_PC15
+    STM32F411_PC14
+    STM32F411_PC13
 

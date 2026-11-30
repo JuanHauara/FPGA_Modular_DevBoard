@@ -203,7 +203,7 @@ GenerateClassCluster=0
 DocumentUniqueId=ERCNMTKS
 
 [Document10]
-DocumentPath=stm32h750.SchDoc
+DocumentPath=MCU_STM32H750.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -220,7 +220,7 @@ GenerateClassCluster=0
 DocumentUniqueId=NCGUMXGD
 
 [Document11]
-DocumentPath=stm32f411.SchDoc
+DocumentPath=MCU_STM32F411.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -254,7 +254,7 @@ GenerateClassCluster=0
 DocumentUniqueId=HOVLWLUX
 
 [Document13]
-DocumentPath=Parallel_NOR_FLASH.SchDoc
+DocumentPath=NOR_FLASH_parallel.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -271,7 +271,7 @@ GenerateClassCluster=0
 DocumentUniqueId=UVDRLGJD
 
 [Document14]
-DocumentPath=NOR_flash.SchDoc
+DocumentPath=NOR_FLASH_serial.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
