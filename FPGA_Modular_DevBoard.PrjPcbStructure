@@ -5,12 +5,12 @@ Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=FPGA
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=FPGA_J3_J4.SchDoc|SheetNumber=2
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=FPGA_J6_J8.SchDoc|SheetNumber=3
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=LEDs.SchDoc|SheetNumber=13
+Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=MCU_STM32F411.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=MCU_STM32H750.SchDoc|SheetNumber=5
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=micro_sd.SchDoc|SheetNumber=12
-Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=NOR_flash.SchDoc|SheetNumber=9
-Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=Parallel_NOR_FLASH.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=NOR_FLASH_parallel.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=NOR_FLASH_serial.SchDoc|SheetNumber=9
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=power_supply.SchDoc|SheetNumber=1
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=seven_segment_displays.SchDoc|SheetNumber=14
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=SRAM.SchDoc|SheetNumber=7
-Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=stm32f411.SchDoc|SheetNumber=6
-Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=stm32h750.SchDoc|SheetNumber=5
 Record=NoMainPathDocument|SourceDocument=buttons_switches_1.SchDoc|FileName=USB_TTL_converter.SchDoc|SheetNumber=10

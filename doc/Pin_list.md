@@ -433,3 +433,11 @@ Pines de la placa BlackPill con MCU STM32F411
     STM32F411_PC14
     STM32F411_PC13
 
+    Los siguientes pines se utilizan únicamente para programar las memorias serial NOR FLASH conectando los puentes en P32:
+        BP12 --> STM32F411_NOR_FLASH_C\E\
+        BP13 --> STM32F411_SPI_SCK
+        BP14 --> STM32F411_SPI_MISO
+        BP15 --> STM32F411_SPI_MOSI
+        PA8  --> STM32F411_NOR_FLASH_W\P\
+
+        TODO: Revisar los puentes en P32 creo que no hacen falta porque hay puentes en el lado de las NOR flash serie.
