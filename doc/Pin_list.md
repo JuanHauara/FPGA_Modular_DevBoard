@@ -43,7 +43,7 @@ Pines de la FPGA
         IO_J16
         IO_H16
         IO_G16
-        IO_JF16
+        IO_F16
         IO_E16
         R_GPLLT_IN
         IO_D14
@@ -60,8 +60,9 @@ Pines de la FPGA
         IO_G15
         IO_F15
         IO_E15
-        STM32H750_LCD_VSYNC
-        STM32H750_LCD_R5
+        IO_E14
+        IO_C15
+        IO_F14
         IO_B16
 
     *Pines J6:
@@ -202,7 +203,7 @@ Los siguientes pines de la FPGA pueden conectarse a la SRAM o al MCU STM32H750
 Los siguientes pines de la FPGA pueden conectarse a la parallel NOR FLASH o al MCU STM32H750
 =============================================================================================
 
-    *Conectar FPGA a la MicroSD (Puentes entre P38 y P40):
+    *Conectar FPGA a la parallel NOR FLASH (Puentes entre P38 y P40):
         IO_M6 --> PAR_NOR_A14
         IO_H15 --> PAR_NOR_A13
         IO_L8 --> PAR_NOR_A8
@@ -234,7 +235,7 @@ Los siguientes pines de la FPGA pueden conectarse a la parallel NOR FLASH o al M
         IO_E3 --> PAR_NOR_A0
         IO_F5 --> PAR_NOR_D0
 
-    *Conectar FPGA al MCU STM32H750 (Puentes entre P38 y P39):
+    *Conectar FPGA a los MCU STM32H750 y STM32F411 (Puentes entre P38 y P39):
         IO_M6 --> STM32H750_LCD_SPARE2
         IO_H15 --> STM32H750_LCD_CLK
         IO_L8 --> LCD_BACKLIGHT_PWM
